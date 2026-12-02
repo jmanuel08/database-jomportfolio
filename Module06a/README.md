@@ -14,13 +14,17 @@ In this module, I learned how to:
 
 | File | Description |
 |---|---|
-| `prepare.py` | Creates a larger historical dataset using the Module 5 database. |
-| `to_parquet.py` | Converts historical data into Parquet files, including a ZSTD-compressed version. |
-| `race.py` | Compares SQLite and DuckDB query performance. |
-| `plan.py` | Examines query execution plans using `EXPLAIN ANALYZE`. |
-| `boundary.py` | Compares insert and lookup performance between SQLite and DuckDB. |
-| `duckdb-notes.md` | Contains measurements, results, and explanations from the module. |
-| `decision-memo.md` | Presents the recommendation for analytical reporting. |
+| [`prepare.py`](prepare.py) | Creates a larger historical dataset using the Module 5 database. |
+| [`to_parquet.py`](to_parquet.py) | Converts historical data into Parquet files, including a ZSTD-compressed version. |
+| [`race.py`](race.py) | Compares SQLite and DuckDB query performance. |
+| [`plan.py`](plan.py) | Examines query execution plans using `EXPLAIN ANALYZE`. |
+| [`boundary.py`](boundary.py) | Compares insert and lookup performance between SQLite and DuckDB. |
+| [`duckdb-notes.md`](duckdb-notes.md) | Contains measurements, results, and explanations from the module. |
+| [`decision-memo.md`](decision-memo.md) | Presents the recommendation for analytical reporting. |
+| [`history.db`](history.db) | Historical SQLite database. |
+| [`report_jobpart.csv`](report_jobpart.csv) | Exported historical dataset. |
+| [`report_history.parquet`](report_history.parquet) | Original Parquet dataset. |
+| [`report_zstd.parquet`](report_zstd.parquet) | ZSTD-compressed Parquet dataset. |
 
 ## Key Findings
 
