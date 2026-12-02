@@ -10,12 +10,12 @@ Through practical SQL exercises, I created and compared normalized and denormali
 
 After completing this module, I learned how to:
 
-1. Identify functional dependencies and candidate keys in a relational database.
-2. Understand data redundancy and the update, insert, and delete anomalies it can cause.
-3. Organize data into related tables following Third Normal Form (3NF).
-4. Compare normalized and denormalized database structures using query benchmarks.
-5. Evaluate query performance, storage usage, and update costs.
-6. Use measurements to recommend an appropriate database design for a given workload.
+1. Identify functional dependencies and candidate keys in a relational database. ([Normalization Notes](normalization-notes.md))
+2. Understand data redundancy and the update, insert, and delete anomalies it can cause. ([Anomalies SQL](anomalies.sql))
+3. Organize data into related tables following Third Normal Form (3NF). ([Normalization Notes](normalization-notes.md), [ER Diagrams](er-diagrams.md), [Setup SQL](setup.sql))
+4. Compare normalized and denormalized database structures using query benchmarks. ([Benchmark SQL](benchmark.sql), [Normalization Notes](normalization-notes.md))
+5. Evaluate query performance, storage usage, and update costs. ([Measurements](measurements.md), [Price SQL](price.sql))
+6. Use measurements to recommend an appropriate database design for a given workload. ([Recommendation](recommendation.md))
 
 ## Module Activities
 
