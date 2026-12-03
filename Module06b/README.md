@@ -16,11 +16,11 @@ This module explores how different database engines can support different worklo
 
 | File | Description |
 |---|---|
-| `json_bench.py` | Tests JSON operations and expression indexes in SQLite. |
-| `kv_compare.py` | Compares Shelve and SQLite performance. |
-| `server_comparison.md` | Documents the PostgreSQL server comparison procedure. |
-| `engine-notes.md` | Records observations from the module exercises. |
-| `decision-record.md` | Documents database engine choices and trade-offs. |
+| [`json_bench.py`](json_bench.py) | Tests JSON operations and expression indexes in SQLite. |
+| [`kv_compare.py`](kv_compare.py) | Compares Shelve and SQLite performance. |
+| [`server_comparison.md`](server_comparison.md) | Documents the PostgreSQL server comparison procedure. |
+| [`engine-notes.md`](engine-notes.md) | Records observations from the module exercises. |
+| [`decision-record.md`](decision-record.md) | Documents database engine choices and trade-offs. |
 
 ## Key Findings
 
@@ -43,7 +43,7 @@ SQLite was faster for writing, while Shelve was slightly faster for reading in t
 
 ### 3. PostgreSQL Server
 
-The PostgreSQL server exercise is not yet completed because I did not have access to the instructor's server. The connection procedure and test instructions are documented in `server_comparison.md`.
+The PostgreSQL server exercise is not yet completed because I did not have access to the instructor's server. The connection procedure and test instructions are documented in [`server_comparison.md`](server_comparison.md).
 
 ### 4. Engine Decisions
 
@@ -54,6 +54,8 @@ My current decisions are:
 - SQLite with JSON for vendor metadata.
 - SQLite for dashboard session state.
 - PostgreSQL as a proposed option for concurrent network users.
+
+The detailed database engine choices and trade-offs are available in [`decision-record.md`](decision-record.md).
 
 ## Reflection
 
