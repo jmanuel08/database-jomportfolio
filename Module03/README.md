@@ -29,11 +29,11 @@ This module focuses on writing SQL queries, checking query execution plans, benc
 
 | File | Description |
 |---|---|
-| `setup.sql` | Creates and populates the warehouse database |
-| `task1.sql` | Dashboard query and execution plan |
-| `bench.py` | Measures query execution time |
-| `injection_demo.py` | Demonstrates SQL injection and bound parameters |
-| `sql-notes.md` | Query plans, benchmark results, observations, and notes |
+| [setup.sql](setup.sql) | Creates and populates the warehouse database |
+| [task1.sql](task1.sql) | Dashboard query and execution plan |
+| [bench.py](bench.py) | Measures query execution time |
+| [injection_demo.py](injection_demo.py) | Demonstrates SQL injection and bound parameters |
+| [sql-notes.md](sql-notes.md) | Query plans, benchmark results, observations, and notes |
 
 ## Reflection
 
